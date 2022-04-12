@@ -1,0 +1,1 @@
+Welcome to the NuMed wiki! NuMed is a an app (clone of Forward) where people can find doctors for primary care and doctors can manage patients. Patients can use the services with or without insurance
