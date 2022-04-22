@@ -1,6 +1,6 @@
 # NuMed User Stories
 
-## Users
+## Users - (Patients)
 
 ### Sign Up
 
@@ -26,7 +26,7 @@
       my valid entries (except my password).
         - So that I can try again without needing to refill forms I entered valid data into.
 
-### Demo User
+### Demo User (Patient)
 
 - As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup 
   and /login pages to allow me to visit the site as a guest without signing up or logging in.
@@ -42,7 +42,7 @@
     - I can log out of my account and be redirected to the home page.
         - So that I can easily log out to keep my information secure.
 
-
+## Patient View
 ## Appointments (CRUD)
 
 ### View Appointments
@@ -98,13 +98,7 @@
   - While on my profile page:
     - I can see my insurance and click a button that deletes the info (after confirmation)
         - So that I can easily delete insurance info
-
-## Search (view only)
-
-### Search and Find a Doctor
-- As any type of user I can find a doctor
-  - While on any page:
-    - I can add search criteria and find a list of doctors matching that search criteria
+    const today = new Date()
 
 ## Categories (view only)
 
@@ -113,11 +107,22 @@
   - While on any page:
     - I can click a category that will show a list of doctors matching that search criteria
 
+## TO BE COMPLETED AFTER MVP
+
+## Search (view only)
+
+### Search and Find a Doctor
+- As any type of user I can find a doctor
+  - While on any page:
+    - I can add search criteria and find a list of doctors matching that search criteria
+
 ### Search and Find a Doctor based on location
 - As any type of user I can find a doctor based on location
   - While on any page:
     - I can click a discovery page that will show a list of specialties and locations of doctors
     - I can click on a choice that will navigate me to a page showing a list of doctors matching my criteria
+
+## VIEW DOCTORS (to be completed later)
 
 ## Doctors (CRU)
 ### View a doctor
